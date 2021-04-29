@@ -1,6 +1,8 @@
 # General
 
-We would like to create a booking system for example:
+We would like to solve the problem that ju have a manual offline booking system in for an example a ledger.
+
+The booking system should be able to work for the following business:
 
 - Washing room - "Requires hands on administration"
 - Group room - "Requires hands on administration"
