@@ -11,7 +11,7 @@ We would like to create a booking system for example:
 
 The Goal is a MVP solution.
 
-# Functions we would likt to have **MVP**
+# Functions we would like to have **MVP**
 
 - Simple UI
 - Login function (Logout)
