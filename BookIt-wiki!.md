@@ -15,12 +15,27 @@ The Goal is a MVP solution.
 
 # Functions we would like to have **MVP**
 
+## Common attributes
+
 - Simple UI
 - Login function (Logout)
-- Create user
-- See available times and make a booking
-- Google calendar integration
+- See available times, make a booking and remove booking
+
+## Customer
+
+- Create user/delete self
 - Add to calendar link (ical)
 - 1 User, unlimited customers
 - 1 Customer/day
 - Book ONE slot time
+- Booking confirmation
+
+## Client
+
+- Add/Remove users (Group room)
+- Possibility to cancel one day totally with mail confirmation to customers if sick or other reason.
+
+
+# Optional
+
+- Google calendar integration
