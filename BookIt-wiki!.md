@@ -17,25 +17,28 @@ The Goal is a MVP solution.
 
 ## Common attributes
 
-- Simple UI
+- Simple UI (Responsive web design)
 - Login function (Logout)
 - See available times, make a booking and remove booking
+- 1h time slots
 
 ## Customer (the one that make bookings)
 
 - Create user/delete self
-- Add to calendar link (ical)
 - 1 User, unlimited customers
 - 1 Customer booking per day, not multiple bookings
 - Book ONE slot time (CRUD)
 - Booking confirmation (email)
 
-## **Hairdresser Client**
+## Hairdresser Client
 
 - Add/Remove users (Group room)
+- CRUD time slots (1h)
 - Possibility to cancel one day totally with mail confirmation to customers if sick or other reason.
 
 
 # Optional
 
 - Google calendar integration
+- Add to calendar link (ical)
+- Custom time (5min-8h)
