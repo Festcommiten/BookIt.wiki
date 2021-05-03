@@ -21,7 +21,7 @@ The Goal is a MVP solution.
 - Login function (Logout)
 - See available times, make a booking and remove booking
 
-## Customer
+## Customer (the one that make bookings)
 
 - Create user/delete self
 - Add to calendar link (ical)
@@ -30,7 +30,7 @@ The Goal is a MVP solution.
 - Book ONE slot time (CRUD)
 - Booking confirmation (email)
 
-## Client
+## **Hairdresser Client**
 
 - Add/Remove users (Group room)
 - Possibility to cancel one day totally with mail confirmation to customers if sick or other reason.
