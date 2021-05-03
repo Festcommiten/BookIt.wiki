@@ -17,7 +17,7 @@ The booking system should be able to work for the following business:
 
 The Goal is a MVP solution.
 
-# Functions we would like to have **MVP**
+# Functions we would like **MVP** to have
 
 ## Common attributes
 
