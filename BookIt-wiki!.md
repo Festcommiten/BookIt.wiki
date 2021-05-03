@@ -10,14 +10,14 @@ The booking system should be able to work for the following business:
 
 - Washing room - "Requires hands on administration"
 - Group room - "Requires hands on administration"
-- **Hairdresser**
+- Hairdresser
 - Naprapat
 - Chiropractor
 - etc
 
 The Goal is a MVP solution.
 
-# Functions we would like **MVP** to have
+# Functions we would like our **MVP** to have
 
 ## Common attributes
 
@@ -46,3 +46,4 @@ The Goal is a MVP solution.
 - Google calendar integration
 - Add to calendar link (ical)
 - Custom time (5min-8h)
+- Separate calendar for multiple seats/room
