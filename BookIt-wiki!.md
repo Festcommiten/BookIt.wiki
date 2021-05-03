@@ -27,8 +27,8 @@ The Goal is a MVP solution.
 - Add to calendar link (ical)
 - 1 User, unlimited customers
 - 1 Customer booking per day, not multiple bookings
-- Book ONE slot time
-- Booking confirmation
+- Book ONE slot time (CRUD)
+- Booking confirmation (email)
 
 ## Client
 
