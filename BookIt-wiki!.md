@@ -6,7 +6,7 @@ The booking system should be able to work for the following business:
 
 - Washing room - "Requires hands on administration"
 - Group room - "Requires hands on administration"
-- Hairdresser
+- **Hairdresser**
 - Naprapat
 - Chiropractor
 - etc
