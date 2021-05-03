@@ -2,8 +2,8 @@
 
 We would like to solve the problem that ju have a manual offline booking system in for an example a ledger.
 
-Companies should be able to log in and add "time slots" that customers should be able to log in and book.
-The customers should be able to see available time slots, booked time slots and cancel a booking.
+Companies should be able to log in and add "time slots" that customers should be able to log in and book.  
+The customers should be able to see available time slots, booked time slots and cancel a booking.  
 The time slots should be 1h long initially.
 
 The booking system should be able to work for the following business:
